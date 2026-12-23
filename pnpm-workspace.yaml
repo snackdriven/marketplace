@@ -2,3 +2,17 @@ allowBuilds:
   "@parcel/watcher": true
   esbuild: true
   less: true
+overrides:
+  brace-expansion@>=2.0.0 <2.1.5: ^2.1.5
+  brace-expansion@>=2.0.0 <2.1.6: ^2.1.6
+  brace-expansion@>=2.0.0 <2.1.7: ^2.1.7
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
+  cross-spawn@>=7.0.4 <7.1.0: ^7.1.0
+  postcss@<8.5.10: ^8.5.10
+  postcss@<=8.5.11: ^8.5.12
+  postcss@<=8.5.17: ^8.5.18
+  postcss@<=8.5.22: ^8.5.23
+  semver@<5.7.3: ^5.7.3
+  semver@>=7.0.0 <7.8.6: ^7.8.6
+  source-map-js@>=1.0.0 <1.2.2: ^1.2.2
